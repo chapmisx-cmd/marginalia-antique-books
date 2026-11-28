@@ -1,0 +1,82 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        background: "var(--background)",
+        foreground: "var(--foreground)",
+        burgundy: {
+          50: "#fbf2f4",
+          100: "#f7e3e7",
+          200: "#f0cbd3",
+          300: "#e4a7b4",
+          400: "#cf7388",
+          500: "#ba4862",
+          600: "#9d334c",
+          700: "#7c253b",
+          800: "#4a1521",
+          900: "#300c14",
+          950: "#1d050a",
+        },
+        ochre: {
+          50: "#fcf8ee",
+          100: "#f8f0d6",
+          200: "#f0dfab",
+          300: "#e6ca7b",
+          400: "#dbb24f",
+          500: "#c5a059",
+          600: "#a68043",
+          700: "#846135",
+          800: "#6d4e2f",
+          900: "#5b4029",
+          950: "#342214",
+        },
+        parchment: {
+          50: "#fcfbf7",
+          100: "#f8f5eb",
+          200: "#f1ebd8",
+          300: "#e7ddbe",
+          400: "#d9c99e",
+          500: "#c9b380",
+          600: "#b59b66",
+          700: "#967e51",
+          800: "#7b6644",
+          900: "#66543a",
+          950: "#382d1c",
+        },
+        ink: {
+          50: "#f5f4f4",
+          100: "#e5e3e2",
+          200: "#ccc8c6",
+          300: "#aca4a1",
+          400: "#887d79",
+          500: "#6f6460",
+          600: "#5a504d",
+          700: "#49413e",
+          800: "#3d3735",
+          900: "#1a1615",
+          950: "#0f0d0c",
+        },
+      },
+      fontFamily: {
+        serif: ["var(--font-cormorant)", "Georgia", "Cambria", "Times New Roman", "serif"],
+        display: ["var(--font-cinzel)", "Georgia", "serif"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+      },
+      boxShadow: {
+        'book': '0 20px 35px -10px rgba(26, 22, 21, 0.35), 0 0 0 1px rgba(197, 160, 89, 0.15)',
+        'book-hover': '0 30px 50px -12px rgba(26, 22, 21, 0.45), 0 0 0 1px rgba(197, 160, 89, 0.35)',
+        'gilt': '0 0 15px rgba(197, 160, 89, 0.3)',
+      },
+    },
+  },
+  plugins: [],
+  darkMode: "class",
+};
+export default config;

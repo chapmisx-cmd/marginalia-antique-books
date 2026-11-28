@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FAF7EE;
+  --foreground: #1A1615;
+  --card: #FFFDF9;
+  --card-foreground: #1A1615;
+  --popover: #FFFDF9;
+  --popover-foreground: #1A1615;
+  --primary: #4A1521;
+  --primary-foreground: #FAF7EE;
+  --secondary: #F1EBD8;
+  --secondary-foreground: #300C14;
+  --muted: #EADFC7;
+  --muted-foreground: #6B5F57;
+  --accent: #C5A059;
+  --accent-foreground: #1A1615;
+  --destructive: #7C253B;
+  --destructive-foreground: #FAF7EE;
+  --border: #E2D7BE;
+  --input: #E2D7BE;
+  --ring: #C5A059;
+  --radius: 0.25rem;
+}
+
+.dark {
+  --background: #141110;
+  --foreground: #EFE9DB;
+  --card: #1D1917;
+  --card-foreground: #EFE9DB;
+  --popover: #1D1917;
+  --popover-foreground: #EFE9DB;
+  --primary: #C5A059;
+  --primary-foreground: #141110;
+  --secondary: #28211E;
+  --secondary-foreground: #EAE2D1;
+  --muted: #2E2724;
+  --muted-foreground: #A6978C;
+  --accent: #9D334C;
+  --accent-foreground: #FAF7EE;
+  --destructive: #9D334C;
+  --destructive-foreground: #FAF7EE;
+  --border: #3A322D;
+  --input: #3A322D;
+  --ring: #C5A059;
+}
+
+/* Antique Laid Paper subtle texture */
+.paper-texture {
+  background-color: var(--background);
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(197, 160, 89, 0.03) 0%, transparent 80%),
+    linear-gradient(rgba(26, 22, 21, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(26, 22, 21, 0.015) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 32px, 32px 100%;
+}
+
+.dark .paper-texture {
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(197, 160, 89, 0.04) 0%, transparent 80%),
+    linear-gradient(rgba(239, 233, 219, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(239, 233, 219, 0.01) 1px, transparent 1px);
+}
+
+/* Deckle edge border effect */
+.deckle-border {
+  border: 1px solid var(--border);
+  box-shadow: inset 0 0 16px rgba(197, 160, 89, 0.08), 0 4px 20px rgba(26, 22, 21, 0.06);
+}
+
+/* Gold foil deboss effect */
+.gilt-foil {
+  color: #C5A059;
+  background: linear-gradient(135deg, #ECC880 0%, #C5A059 50%, #997833 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Antique drop cap / буквица */
+.drop-cap::first-letter {
+  float: left;
+  font-family: var(--font-cinzel), serif;
+  font-size: 3.5rem;
+  line-height: 0.8;
+  padding-top: 4px;
+  padding-right: 10px;
+  padding-bottom: 2px;
+  color: #4A1521;
+}
+
+.dark .drop-cap::first-letter {
+  color: #C5A059;
+}
+
+/* Antique marginalia note styling */
+.marginalia-note {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.875rem;
+  color: #7C253B;
+  border-left: 2px solid #C5A059;
+  padding-left: 0.75rem;
+}
+
+.dark .marginalia-note {
+  color: #E5C98D;
+  border-left-color: #846135;
+}
+
+/* Custom classic scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5A059;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A07D38;
+}
